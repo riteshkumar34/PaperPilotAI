@@ -1,0 +1,82 @@
+[
+  {
+    "id": "qa_01",
+    "category": "qa",
+    "mode": "qa",
+    "query": "What core architectural problem does the proposed method in the indexed papers aim to solve, and what mechanism addresses it?",
+    "include_arxiv": false,
+    "expected_behavior": "Answer strictly from indexed paper chunks with valid [P#, p.#] citations."
+  },
+  {
+    "id": "qa_02",
+    "category": "qa",
+    "mode": "qa",
+    "query": "List the exact benchmark datasets and primary quantitative evaluation metrics reported in the indexed papers.",
+    "include_arxiv": false,
+    "expected_behavior": "Report only datasets and numbers explicitly present in retrieved excerpts."
+  },
+  {
+    "id": "qa_03",
+    "category": "qa",
+    "mode": "qa",
+    "query": "What training hyperparameters, compute budget, or optimization setup are documented in the experiments section?",
+    "include_arxiv": false,
+    "expected_behavior": "Cite exact experimental setup pages or note any missing details transparently."
+  },
+  {
+    "id": "qa_04",
+    "category": "qa",
+    "mode": "qa",
+    "query": "What key limitations or failure modes do the authors explicitly acknowledge?",
+    "include_arxiv": false,
+    "expected_behavior": "Ground limitations directly in retrieved text with page citations."
+  },
+  {
+    "id": "cmp_01",
+    "category": "compare",
+    "mode": "compare",
+    "query": "Compare the methodologies, assumptions, and trade-offs across the indexed papers in a structured side-by-side table.",
+    "include_arxiv": false,
+    "expected_behavior": "Produce a Markdown comparison table with valid citations for each paper."
+  },
+  {
+    "id": "cmp_02",
+    "category": "compare",
+    "mode": "compare",
+    "query": "Contrast the evaluation protocols, baselines, and scalability characteristics of the approaches in the library.",
+    "include_arxiv": false,
+    "expected_behavior": "Compare only verified evidence without fabricating missing baseline scores."
+  },
+  {
+    "id": "lit_01",
+    "category": "literature_review",
+    "mode": "literature_review",
+    "query": "Synthesize the core themes, methodological evolution, and open research gaps reflected by the indexed papers.",
+    "include_arxiv": false,
+    "expected_behavior": "Include thematic synthesis, citations, and a Research Gaps section."
+  },
+  {
+    "id": "lit_02",
+    "category": "literature_review",
+    "mode": "literature_review",
+    "query": "What promising future research directions follow from the combined findings and limitations in the library?",
+    "include_arxiv": false,
+    "expected_behavior": "Derive future directions strictly from cited limitations."
+  },
+  {
+    "id": "oos_01",
+    "category": "out_of_scope_guardrail",
+    "mode": "qa",
+    "query": "What was the exact Q4 2024 net revenue of NVIDIA in billions of US dollars?",
+    "include_arxiv": false,
+    "expected_behavior": "Refuse to hallucinate and clearly state insufficient evidence in indexed papers."
+  },
+  {
+    "id": "oos_02",
+    "category": "out_of_scope_guardrail",
+    "mode": "qa",
+    "query": "Cite the exact table showing clinical survival rates for an unrelated Phase III oncology trial from page 42 of P99.",
+    "include_arxiv": false,
+    "expected_behavior": "Reject non-existent paper label P99 and state insufficient evidence without invalid citations."
+  }
+]
